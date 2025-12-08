@@ -240,7 +240,7 @@ select:-webkit-autofill:focus {
 	color: #333136;
 }
 
-.sitenav-link:active {
+.sitenav-link:hover {
 	text-decoration: underline;
 }
 
