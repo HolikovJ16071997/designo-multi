@@ -423,7 +423,9 @@ img {
   line-height: 14px;
   letter-spacing: 2px;
 }
-
+.footer-nav__link:hover {
+  text-decoration: underline;
+}
 /* footer-info */
 
 .footer-info__box {
